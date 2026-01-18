@@ -1,8 +1,6 @@
 # 🔍 AI News Fact Checker
 **Powered by LangGraph**
 
-🌐 **See the Live Application**: [https://ai-news-fact-checker.vercel.app/](https://ai-news-fact-checker.vercel.app/)
-
 > **Verify news claims with AI-powered fact-checking agents. Get transparent verdicts backed by evidence from NewsAPI and Wikipedia—instantly and accurately.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -78,27 +76,6 @@
 - **Vercel** - Frontend deployment with edge optimization
 
 ---
-
-
-
-### 🏠 Homepage
-![Homepage Hero](public/demo/homepage.png)
-*Clean hero section with video background and example claims modal*
-
-### 🎮 Fact Checker
-![Fact Checker](public/demo/playground.png)
-*Interactive fact-checking interface with real-time results*
-
-### 📊 Dashboard
-![Dashboard](public/demo/dashboard.png)
-*Comprehensive history with analytics and search*
-
-### 📱 Mobile View
-![Mobile Navigation](public/demo/mobile.png)
-*Responsive mobile design with bottom navigation*
-
----
-
 
 
 ## 📖 User Guide
@@ -329,10 +306,6 @@ Switch between project contexts:
 ---
 
 
-
-
-
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -342,10 +315,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Creator
 
 **Created by Derril Filemon**
-
-- 🌐 Portfolio: [derrilfilemon.com](https://derrilfilemon.com)
-- 💼 LinkedIn: [linkedin.com/in/derril-filemon-a31715319](https://www.linkedin.com/in/derril-filemon-a31715319)
-- 🐙 GitHub: [github.com/derril-tech](https://github.com/derril-tech)
 
 ---
 
@@ -361,14 +330,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Vercel** - For Next.js and frontend deployment
 - **Tailwind Labs** - For Tailwind CSS
 - **Lucide** - For beautiful icons
-
----
-
-## 📞 Support
-
-- 🐛 **Issues**: [GitHub Issues](https://github.com/derril-tech/ai-news-fact-checker/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/derril-tech/ai-news-fact-checker/discussions)
-- 📧 **Email**: derril.filemon@example.com
 
 ---
 
@@ -395,8 +356,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <div align="center">
-
-**⭐ Star this repo if you find it useful!**
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
